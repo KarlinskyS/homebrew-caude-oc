@@ -8,8 +8,6 @@ brew install KarlinskyS/caude-oc/coc
 brew services start coc
 ```
 
-Source is pulled from the `caude-o-clock` repo over `git` (SSH), so your
-machine needs working SSH access to that private repo — same credentials
-`git clone` already uses.
+Source is pulled from the `caude-o-clock` repo's `v0.1.0` git tag.
 
 Logs land in `$(brew --prefix)/var/log/coc.log` and `coc.err.log`.
